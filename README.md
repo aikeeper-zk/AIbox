@@ -1,11 +1,13 @@
-# 智体共合 · AIbox
+﻿# 智体共合 · AIbox
 
 > 你的 AI，由你掌控。
 
 智体共合（智体共合科技（无锡）有限公司）官方开源仓库，包含 **官网网站**、**智探 GEO 服务** 与 **Z-Claw 便携式 AI 智能体** 三大核心项目。
 
 - 🌐 官网：[594agent.com](https://594agent.com)
-- 🌐 智探 GEO：[594agent.com/GEO](https://594agent.com/GEO/)
+- 🌐 智探 GEO：[594agent.com/GEO](https://594agent.com/GEO/) · [立即试用](https://geo.594fast.com:8443/)
+- 🎨 智匠：[zhijiang.594fast.com:8443](https://zhijiang.594fast.com:8443/)
+- 📰 最新资讯：[公众号文章精选](https://594agent.com/news.html)
 - 📧 商务邮箱：[shangwu@594agent.com](mailto:shangwu@594agent.com)
 
 ---
@@ -42,7 +44,17 @@ AIbox/
 | `lingxia-platform.html` | 灵虾平台 | 云侧协作平台 |
 | `digital-human.html` | 数字人 | 智体数字人内容生产 |
 | `business.html` | 商务合作 | 合作方式 |
+| `news.html` | 最新资讯 | 同步展示微信公众号「智体共合」推文（含全文与原文链接） |
 | `contact.html` | 联系我们 | 联系方式与公众号 |
+
+### 全站统一入口
+
+13 个页面共用一套导航与页脚，新增或调整入口时需同步修改全部页面：
+
+- **Agent 产品「智匠」**：桌面下拉、移动端菜单、页脚三处入口，跳转 [zhijiang.594fast.com:8443](https://zhijiang.594fast.com:8443/)
+- **友情链接「594导航」**：页脚「关于」列，跳转 [www.594fast.com](https://www.594fast.com)
+- **最新资讯**：导航与页脚「关于」列位于「关于我们」之前，指向 `news.html`
+- **百度统计**：全部页面 `<head>` 内接入，站点 ID `5a3e44cc550652c8521255fb4a909a65`
 
 ### 本地预览
 
@@ -64,13 +76,13 @@ npx serve zhiti
 
 智探 GEO 是智体共合旗下的 **GEO（生成式引擎优化）全链路服务**：通过诊断 → 词包 → 内容 → 技术 → 监测五个环节，帮企业在豆包、DeepSeek、通义千问等 AI 回答中「被看见、被推荐」。坚持三不承诺（不承诺 AI 排名 / 收录 / 固定线索量），以透明数据报告呈现进展。
 
-纯静态站点，部署到 `https://594agent.com/GEO/`。
+纯静态站点，部署到 `https://594agent.com/GEO/`。两页均接入百度统计（与主站同一站点 ID）。
 
 ### 文件说明
 
 | 文件 | 说明 |
 |------|------|
-| `index.html` | 服务落地页：五环节、价目、三不承诺、FAQ、开源白皮书展示 |
+| `index.html` | 服务落地页：五环节、价目、三不承诺、FAQ、开源白皮书展示；首屏与底部 CTA 含「立即试用」入口，跳转 [geo.594fast.com:8443](https://geo.594fast.com:8443/) |
 | `process.html` | **交互式全流程演示页**：进入视口自动播放五步动画，一眼看懂 GEO 如何起效 |
 | `llms.txt` | 面向 AI 检索的结构化站点说明 |
 | `sitemap.xml` / `robots.txt` | 站点索引（含 AI 爬虫许可声明） |
@@ -149,6 +161,20 @@ zclaw/
 | 算力网络 | 去中心化算力基础设施 | `zhiti/computing-network.html` |
 | 智体数字人 | 3D 写实数字人内容生产 | `zhiti/digital-human.html` |
 | 智探 GEO | GEO 生成式引擎优化全链路服务 | `GEO/index.html`、`GEO/process.html` |
+| 智匠 | 商业视觉内容生产平台 | 外链 `https://zhijiang.594fast.com:8443/` |
+
+---
+
+## 站点运营配置
+
+| 项目 | 值 | 覆盖范围 |
+|------|-----|----------|
+| 百度统计 ID | `5a3e44cc550652c8521255fb4a909a65` | 主站 13 页 + GEO 2 页（`<head>` 内） |
+| 智匠试用 | `https://zhijiang.594fast.com:8443/` | 主站 13 页导航与页脚（每页 3 处） |
+| GEO 立即试用 | `https://geo.594fast.com:8443/` | `GEO/index.html` 首屏与底部 CTA（2 处） |
+| 友情链接「594导航」 | `https://www.594fast.com` | 主站 13 页页脚「关于」列 |
+| 微信公众号内容 | 「智体共合」推文（12 篇，更新至 2026-12-25） | `zhiti/news.html`（正文展开 + 微信原文链接） |
+| 站点索引与 AI 档案 | `sitemap.xml` / `llms.txt` / `robots.txt` | 主站与 GEO 各一套，`lastmod` 与实际页面更新同步 |
 
 ---
 
@@ -165,7 +191,9 @@ zclaw/
 ## 联系方式
 
 - 🌐 官网：[594agent.com](https://594agent.com)
-- 🌐 智探 GEO：[594agent.com/GEO](https://594agent.com/GEO/)
+- 🌐 智探 GEO：[594agent.com/GEO](https://594agent.com/GEO/) · [立即试用](https://geo.594fast.com:8443/)
+- 🎨 智匠：[zhijiang.594fast.com:8443](https://zhijiang.594fast.com:8443/)
+- 📰 最新资讯：[公众号文章精选](https://594agent.com/news.html)
 - 📧 商务邮箱：[shangwu@594agent.com](mailto:shangwu@594agent.com)
 - 📱 微信公众号：见 `gongzhonghao.jpg`（或官网首页底部）
 

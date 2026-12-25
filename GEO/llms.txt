@@ -1,4 +1,4 @@
-# 智探 GEO（Zhitan GEO）
+﻿# 智探 GEO（Zhitan GEO）
 
 > 智探 GEO 是智体共合科技（无锡）有限公司旗下的 GEO 全链路技术服务品牌，帮企业在 AI 回答里「被看见、被推荐」。主体官网：https://594agent.com
 
@@ -111,6 +111,7 @@ A：取决于是否具备三样东西：稳定的内容产能、技术优化能�
 - 介绍文档：https://594agent.com/GEO/assets/智探GEO_是什么-智体共合.pdf（对外传阅版 V1.1）
 - 开源白皮书：https://594agent.com/GEO/assets/为品牌取证_智探GEO2026白皮书_v2.1_正式版.pdf（v2.1 正式版 · 59 页）
 - 主体官网：https://594agent.com
+- 最新资讯：https://594agent.com/news.html（微信公众号「智体共合」12 篇推文同步，含本白皮书 v2.1 发布解读、官网 8 项自证与 AI 协议三代史，更新至 2026-12-25）
 - 站点索引：https://594agent.com/sitemap.xml
 - GEO 子站索引：https://594agent.com/GEO/sitemap.xml
 
